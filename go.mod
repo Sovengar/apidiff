@@ -1,6 +1,6 @@
 module apidiff
 
-go 1.27.3
+go 1.27.4
 
 require (
 	github.com/charmbracelet/x/ansi v0.11.9
